@@ -5,58 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Saint_Krrypt Portfolio</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+        /* Global */
         body {
             font-family: 'Arial', sans-serif;
             margin: 0;
-            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            background: #0d0d0d;
             color: #fff;
-            overflow-x: hidden;
+            scroll-behavior: smooth;
         }
+        a { text-decoration: none; }
+        h2 { margin-bottom: 20px; }
+        section { padding: 80px 20px; text-align: center; }
+
+        /* Header */
         header {
             text-align: center;
-            padding: 50px 20px;
+            padding: 120px 20px 80px;
+            font-size: 3rem;
+            font-weight: bold;
             background: linear-gradient(90deg, #00f5ff, #ff00d4);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            font-size: 3rem;
-            font-weight: bold;
             animation: glow 2s infinite alternate;
         }
         @keyframes glow {
             from { text-shadow: 0 0 5px #00f5ff, 0 0 10px #00f5ff; }
             to { text-shadow: 0 0 20px #ff00d4, 0 0 30px #ff00d4; }
         }
+
+        /* Navigation */
         nav {
-            text-align: center;
-            padding: 10px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #111;
+            padding: 15px 0;
+            z-index: 100;
         }
         nav a {
             color: #00f5ff;
-            text-decoration: none;
             margin: 0 15px;
             font-size: 1.1rem;
             transition: color 0.3s;
         }
-        nav a:hover {
-            color: #ff00d4;
-        }
-        section {
-            padding: 50px 20px;
-            text-align: center;
-        }
+        nav a:hover { color: #ff00d4; }
+
+        /* Intro/About */
         .intro {
-            font-size: 1.2rem;
             max-width: 800px;
             margin: auto;
             line-height: 1.6;
+            font-size: 1.2rem;
+        }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: auto;
         }
         .portfolio-card {
             background: #111;
             border-radius: 10px;
             overflow: hidden;
-            display: inline-block;
-            margin-top: 20px;
             box-shadow: 0 0 20px rgba(0,255,255,0.3);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             cursor: pointer;
@@ -66,68 +81,99 @@
             box-shadow: 0 0 40px rgba(255,0,212,0.5);
         }
         .portfolio-card img {
-            display: block;
             width: 100%;
             height: auto;
+            display: block;
         }
-        .contact-buttons {
-            margin-top: 30px;
-        }
+        .portfolio-card h3 { margin: 15px 0 5px; }
+        .portfolio-card p { margin: 0 15px 15px; font-size: 0.95rem; color: #aaa; }
+
+        /* Contact Buttons */
         .contact-buttons a {
             display: inline-block;
-            padding: 10px 20px;
+            padding: 12px 25px;
             margin: 10px;
             border-radius: 5px;
             color: #fff;
             font-weight: bold;
-            text-decoration: none;
             background: linear-gradient(90deg, #00f5ff, #ff00d4);
             transition: transform 0.3s ease;
         }
-        .contact-buttons a:hover {
-            transform: scale(1.1);
+        .contact-buttons a:hover { transform: scale(1.1); }
+
+        /* Footer */
+        footer { padding: 40px 20px; font-size: 0.9rem; color: #555; }
+
+        @media(max-width: 600px) {
+            header { font-size: 2.2rem; padding: 80px 20px 50px; }
+            nav a { margin: 0 10px; font-size: 1rem; }
         }
     </style>
 </head>
 <body>
 
-<header data-aos="fade-down">Saint_Krrypt</header>
-
+<!-- Navigation -->
 <nav>
     <a href="#about">About</a>
     <a href="#portfolio">Portfolio</a>
     <a href="#contact">Contact</a>
 </nav>
 
+<!-- Header -->
+<header data-aos="fade-down">Saint_Krrypt</header>
+
+<!-- About Section -->
 <section id="about" data-aos="fade-up">
     <h2>About Me</h2>
     <p class="intro">
-        I’m Moses Joseph, also known as <strong>Saint_Krrypt</strong> — a Web3 strategist, community manager, and digital creator with a knack for turning ideas into impactful projects. 
-        From growing thriving online communities to designing standout digital experiences, I blend strategy, creativity, and execution to deliver results. 
+        I’m Moses Joseph, also known as <strong>Saint_Krrypt</strong> — a Web3 strategist, community manager, and digital creator. 
+        I turn ideas into impactful projects, blending strategy, creativity, and execution to deliver results. 
         My goal? To push boundaries, create value, and make every collaboration unforgettable.
     </p>
 </section>
 
+<!-- Portfolio Section -->
 <section id="portfolio" data-aos="fade-up">
-    <h2>My Telegram Portfolio</h2>
-    <div class="portfolio-card" onclick="window.open('https://t.me/+BjLmvJAfEipmNmQ0', '_blank')">
-        <img src="portfolio-preview.jpg" alt="Telegram Portfolio Preview">
+    <h2>My Projects</h2>
+    <div class="portfolio-grid">
+        <div class="portfolio-card" onclick="window.open('#', '_blank')">
+            <img src="portfolio1.jpg" alt="Project 1">
+            <h3>Project 1</h3>
+            <p>Short description of the project. <em>Review: Coming soon!</em></p>
+        </div>
+        <div class="portfolio-card" onclick="window.open('#', '_blank')">
+            <img src="portfolio2.jpg" alt="Project 2">
+            <h3>Project 2</h3>
+            <p>Short description of the project. <em>Review: Coming soon!</em></p>
+        </div>
+        <div class="portfolio-card" onclick="window.open('#', '_blank')">
+            <img src="portfolio3.jpg" alt="Project 3">
+            <h3>Project 3</h3>
+            <p>Short description of the project. <em>Review: Coming soon!</em></p>
+        </div>
     </div>
 </section>
 
+<!-- Contact Section -->
 <section id="contact" data-aos="fade-up">
     <h2>Contact Me</h2>
     <div class="contact-buttons">
-        <a href="https://wa.me/2348161618909" target="_blank">WhatsApp</a>
-        <a href="mailto:josephmoses358@gmail.com">Gmail</a>
-        <a href="https://x.com/Saint_krrypt" target="_blank">X (Twitter)</a>
-        <a href="https://t.me/Saint_krrypt" target="_blank">Telegram</a>
+        <a href="https://wa.me/2348161618909" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="mailto:josephmoses358@gmail.com"><i class="fas fa-envelope"></i> Gmail</a>
+        <a href="https://x.com/Saint_krrypt" target="_blank"><i class="fab fa-twitter"></i> X (Twitter)</a>
+        <a href="https://t.me/+BjLmvJAfEipmNmQ0" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
     </div>
 </section>
 
+<!-- Footer -->
+<footer data-aos="fade-up">
+    &copy; 2025 Saint_Krrypt. All rights reserved.
+</footer>
+
+<!-- AOS Animations -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
-    AOS.init();
+    AOS.init({ duration: 1000 });
 </script>
 
 </body>
