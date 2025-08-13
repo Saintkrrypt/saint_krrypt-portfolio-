@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saint_Krrypt Portfolio</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(90deg, #00f5ff, #ff00d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 3rem;
+            font-weight: bold;
+            animation: glow 2s infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #00f5ff, 0 0 10px #00f5ff; }
+            to { text-shadow: 0 0 20px #ff00d4, 0 0 30px #ff00d4; }
+        }
+        nav {
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: #00f5ff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff00d4;
+        }
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .intro {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.6;
+        }
+        .portfolio-card {
+            background: #111;
+            border-radius: 10px;
+            overflow: hidden;
+            display: inline-block;
+            margin-top: 20px;
+            box-shadow: 0 0 20px rgba(0,255,255,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .portfolio-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(255,0,212,0.5);
+        }
+        .portfolio-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .contact-buttons {
+            margin-top: 30px;
+        }
+        .contact-buttons a {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 5px;
+            color: #fff;
+            font-weight: bold;
+            text-decoration: none;
+            background: linear-gradient(90deg, #00f5ff, #ff00d4);
+            transition: transform 0.3s ease;
+        }
+        .contact-buttons a:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+<header data-aos="fade-down">Saint_Krrypt</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p class="intro">
+        I’m Moses Joseph, also known as <strong>Saint_Krrypt</strong> — a Web3 strategist, community manager, and digital creator with a knack for turning ideas into impactful projects. 
+        From growing thriving online communities to designing standout digital experiences, I blend strategy, creativity, and execution to deliver results. 
+        My goal? To push boundaries, create value, and make every collaboration unforgettable.
+    </p>
+</section>
+
+<section id="portfolio" data-aos="fade-up">
+    <h2>My Telegram Portfolio</h2>
+    <div class="portfolio-card" onclick="window.open('https://t.me/+BjLmvJAfEipmNmQ0', '_blank')">
+        <img src="portfolio-preview.jpg" alt="Telegram Portfolio Preview">
+    </div>
+</section>
+
+<section id="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <div class="contact-buttons">
+        <a href="https://wa.me/2348161618909" target="_blank">WhatsApp</a>
+        <a href="mailto:josephmoses358@gmail.com">Gmail</a>
+        <a href="https://x.com/Saint_krrypt" target="_blank">X (Twitter)</a>
+        <a href="https://t.me/Saint_krrypt" target="_blank">Telegram</a>
+    </div>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>
